@@ -6,7 +6,7 @@ Welcome to the Testing-CCD-JIP-AFB-JFC wiki!
 | ------------- | ---------------- | -------------------------- | -------------- |  
 | Delgado       | Cristhian Camilo | cc.delgado@uniandes.edu.co | cristhiandp    |
 | Puyo          | Jorge Iván       | ji.puyo@uniandes.edu.co    | JorgeIvanPuyo  |    
-| Becerra       | Adrian Francisco |           @uniandes.edu.co | elle184        | 
+| Becerra       | Adrian Francisco | a.becerraa@uniandes.edu.co | elle184        | 
 | Juan          |    Copete        | jf.copete@uniandes.edu.co  | jfcopete       |
 
 ## Listado de Escenarios
