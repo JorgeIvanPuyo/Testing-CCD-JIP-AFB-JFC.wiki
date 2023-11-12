@@ -1,6 +1,6 @@
 Welcome to the Testing-CCD-JIP-AFB-JFC wiki!
 
-### Conformación equipo
+## Conformación equipo
 
 | Apellido      | Nombres          | Email uniandes             | Usuario github | 
 | ------------- | ---------------- | -------------------------- | -------------- |  
