@@ -13,4 +13,7 @@
 
 | Pros  |  Contras  |
 | ----  |  -------  |
-| pro 1 |  Contra 1 |
+| Entrega un informa muy detallado y fácil de interpretar de las pruebas realizadas. |  Dificil configuración inicial, no logramos hacerlo funcionar en ubuntu.  |
+| Al usar Guerkin directamente facilita la escritura de los escenarios. |  Muy poca documentación y soporte de comunidad.  |
+|  |  Dificil uso de selectores debido a la poca documentación.  |
+|  |  En windows, no permite correr varios escenarios de prueba de secuencial.  |
