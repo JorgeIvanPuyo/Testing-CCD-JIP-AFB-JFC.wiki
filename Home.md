@@ -24,10 +24,10 @@
 |  9  | Login, navegar a editar un post, cambiar el titulo y la descripción, volver al listado de posts sin haber guardado cambios, una ventana emergente aparece informando que no se han guardado cambios, hacer click sobre la opción de dejar la edición "Leave", volver al listado de post y validar que el post no haya sido modificado  | cristhiandp          |  elle184            |
 |  10 | Login, navegar a editar un post, abrir las configuraciones del post, click sobre borrar, en la ventana emergente seleccionar permanecer "Stay" y validar que el post no haya sido borrado en el listado de posts | cristhiandp          |  elle184            |
 |  11 | Borrado de un Post Publicado                                                                  | jfcopete             |  JorgeIvanPuyo      |
-|  12 | Escenario 12                                                                                  | jfcopete             |  JorgeIvanPuyo      |
-|  13 | Escenario 13                                                                                  | jfcopete             |  JorgeIvanPuyo      |
-|  14 | Escenario 14                                                                                  | jfcopete             |  JorgeIvanPuyo      |
-|  15 | Escenario 15                                                                                  | jfcopete             |  JorgeIvanPuyo      |
+|  12 | Borrado de un Post Draft                                                                      | jfcopete             |  JorgeIvanPuyo      |
+|  13 | Cancelación en proceso de borrado de post Draft                                               | jfcopete             |  JorgeIvanPuyo      |
+|  14 | Cancelación en proceso de borrado de post Publicado                                           | jfcopete             |  JorgeIvanPuyo      |
+|  15 | Creación de un nuevo member                                                                   | jfcopete             |  JorgeIvanPuyo      |
 |  16 | Escenario 16                                                                                  | jfcopete             |  elle184            |
 |  17 | Escenario 17                                                                                  | jfcopete             |  elle184            |
 |  18 | Escenario 18                                                                                  | jfcopete             |  elle184            |
