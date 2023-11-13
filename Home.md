@@ -28,11 +28,11 @@
 |  13 | Cancelación en proceso de borrado de post Draft                                               | jfcopete             |  JorgeIvanPuyo      |
 |  14 | Cancelación en proceso de borrado de post Publicado                                           | jfcopete             |  JorgeIvanPuyo      |
 |  15 | Creación de un nuevo member                                                                   | jfcopete             |  JorgeIvanPuyo      |
-|  16 | Escenario 16                                                                                  | jfcopete             |  elle184            |
-|  17 | Escenario 17                                                                                  | jfcopete             |  elle184            |
-|  18 | Escenario 18                                                                                  | jfcopete             |  elle184            |
-|  19 | EScenario 19                                                                                  | jfcopete             |  elle184            |
-|  20 | Escenario 20                                                                                  | jfcopete             |  elle184            |
+|  16 | Validacion de email al crear nuevo member                                                     | jfcopete             |  elle184            |
+|  17 | Creación de nuevo member despues de haber fallado al ingresar email y corregido informacion.  | jfcopete             |  elle184            |
+|  18 | Interrupción en la creación de un nuevo member                                                | jfcopete             |  elle184            |
+|  19 | Creación un nuevo tag                                                                         | jfcopete             |  elle184            |
+|  20 | Agregar un tag a un post                                                                      | jfcopete             |  elle184            |
 
 ## Listado de Funcionalidades puestas a prueba en los escenarios
 
@@ -43,5 +43,8 @@
 | 3              | Editar un post existente                                                               |
 | 4              | Hacer Unpublish (dar de baja) a un post publicado                                      |
 | 5              | Guardar un post como Draft (borrador)                                                  |
+| 6              | Crear un nuevo member                                                                  |
+| 7              | Crear un nuevo tag                                                                  |
+
 
 
