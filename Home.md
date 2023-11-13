@@ -18,12 +18,12 @@
 |  3  | Login, navegar, proceso de crear un nuevo post incompleto, el post se debe guardar como draft | cristhiandp          |  JorgeIvanPuyo      |
 |  4  | Login, navegar, proceso de editar un post y guardarlo como draft                              | cristhiandp          |  JorgeIvanPuyo      |
 |  5  | Login, navegar, proceso de editar un post y publicarlo                                        | cristhiandp          |  JorgeIvanPuyo      |
-|  6  | Dar de baja una publicación | cristhiandp                                                     | cristhiandp          |  elle184            |
+|  6  | Dar de baja una publicación                                                                   | cristhiandp          |  elle184            |
 |  7  | Verificar que una publicación no se puede actualizar                                          | cristhiandp          |  elle184            |
 |  8  | Verificar que se puede actualizar la información de una publicación                           | cristhiandp          |  elle184            |
 |  9  | EScenario 9                                                                                   | cristhiandp          |  elle184            |
 |  10 | Escenario 10                                                                                  | cristhiandp          |  elle184            |
-|  11 | Escenario 11                                                                                  | jfcopete             |  JorgeIvanPuyo      |
+|  11 | Borrado de un Post Publicado                                                                  | jfcopete             |  JorgeIvanPuyo      |
 |  12 | Escenario 12                                                                                  | jfcopete             |  JorgeIvanPuyo      |
 |  13 | Escenario 13                                                                                  | jfcopete             |  JorgeIvanPuyo      |
 |  14 | Escenario 14                                                                                  | jfcopete             |  JorgeIvanPuyo      |
