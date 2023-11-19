@@ -2,8 +2,8 @@
 
 | Pros  |  Contras  |
 | ----  |  -------  |
-| - Fácil configuración y buena compatibilidad con versiones de Node. |   | 
-| - Documentación extensa y una comunidad activa que brinda soporte. |   |
+| - Fácil configuración y buena compatibilidad con versiones de Node. | Puede llegar a ser sensible con diferencies muy detalladas de las imágenes que se estén analiando. | 
+| - Documentación extensa y una comunidad activa que brinda soporte. | |
 | - API sencillo para el analisis de imagenes. |   |
 | - Buena personalizacion en cuanto a humbral y entrega de reporte. |   |
 
