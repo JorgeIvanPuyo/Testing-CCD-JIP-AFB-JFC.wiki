@@ -33,7 +33,11 @@
 |  18 | Interrupción en la creación de un nuevo member                                                | jfcopete             |  elle184            |
 |  19 | Creación un nuevo tag                                                                         | jfcopete             |  elle184            |
 |  20 | Agregar un tag a un post                                                                      | jfcopete             |  elle184            |
-
+|  21 | Agregar un  miembro con email de nombre                                                       | jfcopete             |                     |
+|  22 | Agregar un  miembro con URL de nombre                                                         | jfcopete             |                     |
+|  23 | Agregar un tag con email de nombre                                                            | jfcopete             |                     |
+|  24 | Agregar un tag con URL de nombre                                                              | jfcopete             |                     |
+|  25 | Agregar un tag (URL) a un post                                                                | jfcopete             |                     |
 ## Listado de Funcionalidades puestas a prueba en los escenarios
 
 | Funcionalidad  | Descripción                                                                            | 
